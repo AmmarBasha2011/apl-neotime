@@ -3,7 +3,7 @@
  "package": "neotime",
  "version": "1.0.0",
  "title": "مكتبة neotime للغة APL",
- "description": "مكتبة neotime للغة APL. كلمات عربية للغة APL تلف حزمة neotime.",
+ "description": "أنواع زمنية بدقة النانوثانية بأسماء عربية: الحساب والساعات والمناطق الزمنية.",
  "entry": "neotime_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
